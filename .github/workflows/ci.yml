@@ -78,14 +78,10 @@ jobs:
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
       # Catches a manifest mistake before spending time building it.
-      # appid-url-not-reachable excepted (build-aux/flatpak/lint-exceptions.json):
-      # the reverse-DNS app id resolves to the repo's GitHub URL, unreachable
-      # while the repo stays private (CLAUDE.md rule 12; lifted at chantier 7).
       - name: Lint the Flatpak manifest
         run: >
-          flatpak-builder-lint --exceptions
-          --user-exceptions build-aux/flatpak/lint-exceptions.json
-          manifest build-aux/flatpak/io.github.vertours.Bougeotte.yml
+          flatpak-builder-lint manifest
+          build-aux/flatpak/io.github.vertours.Bougeotte.yml
       - uses: flatpak/flatpak-github-actions/flatpak-builder@79327416609af08178ad73b352877e51450790b3 # v6.8
         with:
           bundle: bougeotte.flatpak

@@ -179,12 +179,18 @@ réel, comme avant ce document).
 
 ## Chantier 7 : publication
 
-- Décision sur le sort de la branche `origin/public-propre` (voir
-  `docs/internal/STATE.md`).
-- Reprend la section « Avant toute publication » ci-dessous.
-- Une fois le dépôt public : retirer `appid-url-not-reachable` de
-  `build-aux/flatpak/lint-exceptions.json` (chantier 5), l'URL de
-  l'identifiant d'application devenant enfin accessible.
+Dépôt public, historique neuf (mission autonome n° 6, 30/11/2026).
+Reste la dernière étape : le tag et la release `v1.0.0`. Voir
+`docs/internal/STATE.md` pour le détail.
+
+- `origin/public-propre` : instantané obsolète d'avant la refonte,
+  resté dans l'ancien dépôt (`VertOurs/bougeotte-dev`), désormais
+  privé et archivé. Aucune action : ce dépôt n'est plus celui qui
+  avance.
+- Section « Avant toute publication » ci-dessous : faite.
+- `appid-url-not-reachable` retiré de
+  `build-aux/flatpak/lint-exceptions.json`, l'URL de l'identifiant
+  d'application étant désormais accessible (dépôt public).
 
 ## Backlog (après la publication)
 
@@ -196,12 +202,13 @@ réel, comme avant ce document).
 
 ## Avant toute publication (dépôt public)
 
-Le dépôt est maintenant sur GitHub, mais en **privé** (`https://github.com/VertOurs/bougeotte`,
-créé le 26/11/2026) : l'historique actuel (avec les données personnelles codées en dur) y est
-poussé tel quel, accès limité à toi seul. Les points ci-dessous restent à faire avant de passer
-ce dépôt en **public**.
+Fait (mission autonome n° 6, 30/11/2026) : `https://github.com/VertOurs/bougeotte`
+est maintenant le dépôt public du projet, avec un historique neuf (un seul
+commit, `Bougeotte 1.0.0`). L'ancien dépôt, qui contenait l'historique
+détaillé avec les données personnelles codées en dur de ses tout premiers
+commits, est devenu `VertOurs/bougeotte-dev`, privé et archivé.
 
 - [x] Sortir les données personnelles codées en dur (poids par défaut générique, plus de première séance pré-remplie)
-- [ ] Ne pas garder l'historique actuel pour la version publique : il contient ces données. Republier avec un historique neuf (un seul commit propre), par exemple dans un nouveau dépôt.
-- [ ] Utiliser l'adresse e-mail « noreply » du fournisseur (GitHub) pour les commits publics
-- [ ] Vérifier qu'aucun fichier de données (`data*.json`) ni aucune pesée n'est dans le dépôt
+- [x] Ne pas garder l'historique actuel pour la version publique : il contient ces données. Republié avec un historique neuf (un seul commit propre), dans un nouveau dépôt.
+- [x] Utiliser l'adresse e-mail « noreply » du fournisseur (GitHub) pour les commits publics
+- [x] Vérifier qu'aucun fichier de données (`data*.json`) ni aucune pesée n'est dans le dépôt

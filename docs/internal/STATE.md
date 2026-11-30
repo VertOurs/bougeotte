@@ -316,3 +316,21 @@ PNG (`tEXt`) pour une métadonnée personnelle.
    référencé nulle part par une date. Alternative écartée : dater le
    document de son ajout au dépôt Git plutôt que de l'événement qu'il
    décrit, jugé trompeur.
+
+### Phases 3 et 4 : republication et passage en public
+
+`VertOurs/bougeotte` (phase 3) : historique neuf, un seul commit
+(`Bougeotte 1.0.0`), identité `Raphaël Perrin
+<78792355+VertOurs@users.noreply.github.com>` vérifiée (auteur et
+committer). Second audit de confidentialité sur ce dossier avant le
+premier push : mêmes recherches qu'en phase 2, rien trouvé. CI verte
+(5 jobs) dès le premier push. L'ancien dépôt est devenu
+`VertOurs/bougeotte-dev`, privé, `origin` du dossier de travail habituel
+repointé vers lui avant toute autre opération.
+
+Phase 4 : dépôt passé en public (`gh repo edit --visibility public`),
+réglages alignés sur Rature (fusion squash uniquement, suppression
+automatique des branches fusionnées, wiki activé, pas de secret
+requis). Cette branche (`chore/finish-publication`) retire
+l'exception de lint devenue sans objet et coche la liste « Avant toute
+publication » de `ROADMAP.md`. Reste : tag et release `v1.0.0`.
