@@ -1,0 +1,19 @@
+{
+  "version": 1,
+  "poids": 78,
+  "badges": ["premiere", "habitude"],
+  "seances": [
+    {
+      "date": "2026-02-01T08:00:00",
+      "minutes": 15,
+      "niveau": 12,
+      "type": "complete"
+    },
+    {
+      "date": "2026-02-03T08:00:00",
+      "minutes": 20,
+      "niveau": 12,
+      "type": "complete"
+    }
+  ]
+}

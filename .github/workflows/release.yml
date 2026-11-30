@@ -1,0 +1,93 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+# SPDX-FileCopyrightText: 2026 VertOurs
+
+name: Release
+
+on:
+  push:
+    tags: ['v*']
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: Existing tag to (re)publish
+        required: true
+
+permissions:
+  contents: read
+
+concurrency:
+  group: release
+  cancel-in-progress: false
+
+env:
+  RELEASE_TAG: ${{ inputs.tag || github.ref_name }}
+
+jobs:
+  # Runs before anything builds: a manual run could otherwise build and
+  # release a branch or a bare commit. Only an existing tag shaped
+  # vX.Y.Z goes through.
+  check-tag:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Refuse anything but an existing vX.Y.Z tag
+        run: |
+          if [[ ! "$RELEASE_TAG" =~ ^v[0-9]+\.[0-9]+\.[0-9]+$ ]]; then
+            echo "::error::the release tag is not shaped vX.Y.Z"
+            exit 1
+          fi
+          if ! gh api "repos/$GH_REPO/git/ref/tags/$RELEASE_TAG" >/dev/null; then
+            echo "::error::tag '$RELEASE_TAG' does not exist"
+            exit 1
+          fi
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+
+  build:
+    needs: check-tag
+    runs-on: ubuntu-latest
+    container:
+      # gnome-51, pinned by digest (docs/internal/STATE.md records how it
+      # was resolved and when); Dependabot does not track this reference.
+      image: ghcr.io/flathub-infra/flatpak-github-actions@sha256:c9ef2bd7f2458a5c9066ad991017f3b7545f8ba6cffdac262f0785f952ff682f
+      options: --privileged
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          # The tag namespace, so a branch with the same name never wins.
+          ref: refs/tags/${{ env.RELEASE_TAG }}
+
+      - uses: flatpak/flatpak-github-actions/flatpak-builder@79327416609af08178ad73b352877e51450790b3 # v6.8
+        with:
+          bundle: bougeotte.flatpak
+          manifest-path: build-aux/flatpak/io.github.vertours.Bougeotte.yml
+          # The tag, not github.sha: on a workflow_dispatch republish,
+          # github.sha is the default branch's tip, not the republished
+          # tag actually checked out above.
+          cache-key: flatpak-release-${{ env.RELEASE_TAG }}
+
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: bundle
+          path: bougeotte.flatpak
+          if-no-files-found: error
+
+  release:
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          name: bundle
+
+      - name: Attach the bundle to the release
+        run: |
+          gh release view "$RELEASE_TAG" >/dev/null 2>&1 \
+            || gh release create "$RELEASE_TAG" --verify-tag \
+                 --title "$RELEASE_TAG" --notes "See CHANGELOG.md."
+          gh release upload "$RELEASE_TAG" bougeotte.flatpak --clobber
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}

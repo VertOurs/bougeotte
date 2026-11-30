@@ -1,0 +1,96 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+# SPDX-FileCopyrightText: 2026 VertOurs
+
+[project]
+name = "bougeotte"
+version = "1.0.0"
+description = "A playful tracker for a desk elliptical bike (GTK4 + libadwaita)"
+readme = "README.md"
+license = "GPL-3.0-or-later"
+authors = [{ name = "VertOurs", email = "vertours.dev@gmail.com" }]
+# Plancher choisi librement : la distribution est uniquement en Flatpak
+# (chantier 5), donc la version de Python d'une distribution hôte n'a pas
+# d'importance (y compris une base ancienne comme Ubuntu 24.04, qui ne
+# fournit que 3.12). Seul compte le runtime GNOME packagé avec l'application ;
+# voir docs/internal/STATE.md.
+requires-python = ">=3.13"
+# Aucune dépendance de paquet : PyGObject (gi) vient du système (voir README.md).
+dependencies = []
+
+# Versions exactes : la CI et chaque contributeur lancent le même ruff, le même
+# mypy, le même pytest. Installer avec `pip install --group dev` (pip 25.1+).
+[dependency-groups]
+dev = [
+    "ruff==0.17.6",
+    "mypy==2.4.1",
+    "pytest==9.2.0",
+    "pytest-cov==7.1.0",
+]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+
+# Porte de couverture : pytest --cov. Le paquet core/ seulement (pas de gi).
+# branch=true : les deux côtés d'un if comptent. 100 % atteint au chantier 2a ;
+# tout nouveau code dans core/ doit garder ce seuil.
+[tool.coverage.run]
+source = ["bougeotte.core"]
+branch = true
+
+[tool.coverage.report]
+fail_under = 100
+show_missing = true
+skip_covered = true
+
+# Strict sur tout src/bougeotte (ADR à venir, chantier 3) : core/ est du
+# Python pur, entièrement vérifiable ; ui/ est annoté depuis le chantier 4a
+# (l'override ignore_errors qui le dispensait est retiré, voir ROADMAP.md).
+# Bloquant en CI depuis le chantier 2a (voir ci.yml).
+[tool.mypy]
+files = ["src/bougeotte"]
+mypy_path = ["src"]
+python_version = "3.13"
+strict = true
+
+# PyGObject ships no stubs. Without PyGObject installed, mypy reports
+# "Cannot find implementation or library stub" (import-not-found); with it
+# installed but unstubbed (as under `nix develop`, see CLAUDE.md section 3),
+# it reports "Library stubs not installed" (import-untyped) instead. A
+# per-module ignore_missing_imports silences both, unlike a `# type: ignore`
+# comment pinned to one specific error code.
+[[tool.mypy.overrides]]
+module = ["gi", "gi.*"]
+ignore_missing_imports = true
+
+[tool.ruff]
+line-length = 88
+target-version = "py313"
+src = ["src", "tests"]
+
+[tool.ruff.lint]
+select = [
+    "E",   # pycodestyle errors
+    "W",   # pycodestyle warnings
+    "F",   # pyflakes
+    "I",   # isort
+    "N",   # pep8-naming
+    "UP",  # pyupgrade
+    "B",   # flake8-bugbear
+    "FBT", # flake8-boolean-trap
+    "SIM", # flake8-simplify
+    "RUF", # ruff-specific rules
+    "S",   # flake8-bandit
+    "C90", # mccabe complexity
+]
+# S311 (random) : faux positif, aucun usage cryptographique dans l'appli.
+ignore = ["S311"]
+# format_nombre() sépare les milliers par une espace fine insécable (typographie
+# française correcte pour « 1 000 »), pas une vraie espace : ce n'est pas une
+# confusion, c'est voulu.
+allowed-confusables = [" "]
+
+[tool.ruff.lint.per-file-ignores]
+# assert est l'outil normal de pytest, pas un bug de sécurité. S314 : le
+# seul XML analysé dans les tests est le metainfo du dépôt lui-même
+# (test_versions.py), jamais une entrée utilisateur.
+"tests/*" = ["S101", "S314"]

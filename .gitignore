@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Outils de test et d'analyse
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+
+# Données personnelles : ne jamais les commiter
+/data.json
+/data-illisible-*.json
+/data*.tmp
+
+# Build Meson
+build/
+build-flatpak/
+
+# Packaging Flatpak
+.flatpak-builder/
+build-dir/
+repo/
+*.flatpak
+
+# Catalogue de traduction compilé : généré par `meson compile`, plus commité
+# (chantier 5), comme chez Rature.
+*.mo
+
+# Réglages locaux de l'agent
+.claude/settings.local.json
+.claude/*.tmp.*
+
+# Divers
+*.log
+*.swp
+.DS_Store

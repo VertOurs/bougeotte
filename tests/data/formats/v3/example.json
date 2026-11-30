@@ -1,0 +1,26 @@
+{
+  "version": 3,
+  "weighings": [
+    {"id": "a1b2c3d4", "date": "2026-02-01T08:00:00", "weight": 78},
+    {"id": "e5f6a7b8", "date": "2026-02-15T08:00:00", "weight": 77}
+  ],
+  "sessions": [
+    {
+      "id": "11112222",
+      "date": "2026-02-01T08:00:00",
+      "phases": [{"minutes": 15, "level": 12}],
+      "type": "complete"
+    },
+    {
+      "id": "33334444",
+      "date": "2026-02-03T08:00:00",
+      "phases": [{"minutes": 10, "level": 11}, {"minutes": 5, "level": 9}],
+      "type": "short"
+    }
+  ],
+  "weighing_reminder": true,
+  "last_weighing_reminder": "2026-02-10T09:00:00",
+  "session_reminder": false,
+  "last_session_reminder": null,
+  "program_start": null
+}

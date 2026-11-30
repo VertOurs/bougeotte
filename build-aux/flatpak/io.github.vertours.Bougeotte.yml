@@ -1,0 +1,30 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+# SPDX-FileCopyrightText: 2026 VertOurs
+
+id: io.github.vertours.Bougeotte
+runtime: org.gnome.Platform
+runtime-version: '51'
+sdk: org.gnome.Sdk
+command: bougeotte
+
+finish-args:
+  - --socket=wayland
+  - --socket=fallback-x11
+  - --device=dri
+  - --share=ipc
+  # No --filesystem: data lives under the Flatpak-managed XDG data dir
+  # (~/.var/app/io.github.vertours.Bougeotte/), and importing an old file
+  # goes through the file portal (Gtk.FileDialog), already sandboxed.
+
+modules:
+  - name: bougeotte
+    buildsystem: meson
+    sources:
+      - type: dir
+        path: ../..
+        skip:
+          - .flatpak-builder
+          - .git
+          - .venv
+          - build
+          - build-flatpak

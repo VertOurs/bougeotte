@@ -1,0 +1,10 @@
+[Desktop Entry]
+Name=Bougeotte
+Comment=Track your desk elliptical bike sessions
+Type=Application
+Exec=bougeotte
+Icon=io.github.vertours.Bougeotte
+Terminal=false
+Categories=GTK;Utility;
+Keywords=sport;cycling;elliptical;fitness;
+StartupNotify=true

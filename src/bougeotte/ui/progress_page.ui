@@ -1,0 +1,136 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<interface>
+  <template class="BougeotteProgressPage" parent="GtkScrolledWindow">
+    <property name="hscrollbar-policy">never</property>
+    <property name="vexpand">True</property>
+    <property name="child">
+      <object class="AdwClamp">
+        <property name="maximum-size">520</property>
+        <property name="child">
+          <object class="GtkBox">
+            <property name="orientation">vertical</property>
+            <property name="spacing">0</property>
+            <child>
+              <object class="AdwBanner" id="data_file_banner">
+                <property name="revealed">False</property>
+              </object>
+            </child>
+            <child>
+              <object class="GtkBox" id="content_box">
+                <property name="orientation">vertical</property>
+                <property name="spacing">24</property>
+                <property name="margin-top">18</property>
+                <property name="margin-bottom">24</property>
+                <property name="margin-start">16</property>
+                <property name="margin-end">16</property>
+                <child>
+                  <object class="GtkBox" id="dynamic_box">
+                    <property name="orientation">vertical</property>
+                    <property name="spacing">24</property>
+                  </object>
+                </child>
+                <child>
+                  <object class="AdwPreferencesGroup" id="weighing_history_group">
+                    <property name="title" translatable="yes">Weighing history</property>
+                    <child>
+                      <object class="GtkListBox" id="weighing_list">
+                        <style>
+                          <class name="boxed-list"/>
+                        </style>
+                      </object>
+                    </child>
+                  </object>
+                </child>
+                <child>
+                  <object class="GtkBox" id="badges_box">
+                    <property name="orientation">vertical</property>
+                  </object>
+                </child>
+                <child>
+                  <object class="AdwPreferencesGroup" id="session_history_group">
+                    <property name="title" translatable="yes">Session history</property>
+                    <property name="header-suffix">
+                      <object class="GtkButton" id="add_session_button">
+                        <property name="label" translatable="yes">Add a past session</property>
+                        <property name="valign">center</property>
+                        <style>
+                          <class name="flat"/>
+                        </style>
+                      </object>
+                    </property>
+                    <child>
+                      <object class="GtkListBox" id="session_list">
+                        <style>
+                          <class name="boxed-list"/>
+                        </style>
+                      </object>
+                    </child>
+                  </object>
+                </child>
+                <child>
+                  <object class="AdwPreferencesGroup">
+                    <property name="title" translatable="yes">Settings</property>
+                    <child>
+                      <object class="AdwSpinRow" id="weight_row">
+                        <property name="title" translatable="yes">Your weight (kg)</property>
+                        <property name="subtitle" translatable="yes">Only used to estimate calories</property>
+                        <property name="adjustment">
+                          <object class="GtkAdjustment">
+                            <property name="lower">40</property>
+                            <property name="upper">250</property>
+                            <property name="step-increment">1</property>
+                          </object>
+                        </property>
+                      </object>
+                    </child>
+                    <child>
+                      <object class="AdwSwitchRow" id="weighing_reminder_row">
+                        <property name="title" translatable="yes">Weekly weigh-in reminder</property>
+                        <property name="subtitle" translatable="yes">A message if you haven't logged your weight in a week (no obligation)</property>
+                      </object>
+                    </child>
+                    <child>
+                      <object class="AdwSwitchRow" id="session_reminder_row">
+                        <property name="title" translatable="yes">Reminder if no session in several days</property>
+                        <property name="subtitle" translatable="yes">A message after 4 days without an intense session (no obligation)</property>
+                      </object>
+                    </child>
+                  </object>
+                </child>
+                <child>
+                  <object class="AdwPreferencesGroup">
+                    <property name="title" translatable="yes">Data</property>
+                    <child>
+                      <object class="AdwActionRow">
+                        <property name="title" translatable="yes">Export my data</property>
+                        <property name="subtitle" translatable="yes">To a JSON file in your home folder</property>
+                        <child type="suffix">
+                          <object class="GtkButton" id="export_button">
+                            <property name="label" translatable="yes">Export</property>
+                            <property name="valign">center</property>
+                          </object>
+                        </child>
+                      </object>
+                    </child>
+                    <child>
+                      <object class="AdwActionRow">
+                        <property name="title" translatable="yes">Import data</property>
+                        <property name="subtitle" translatable="yes">Replaces your current data (a backup is made first)</property>
+                        <child type="suffix">
+                          <object class="GtkButton" id="import_button">
+                            <property name="label" translatable="yes">Import…</property>
+                            <property name="valign">center</property>
+                          </object>
+                        </child>
+                      </object>
+                    </child>
+                  </object>
+                </child>
+              </object>
+            </child>
+          </object>
+        </property>
+      </object>
+    </property>
+  </template>
+</interface>

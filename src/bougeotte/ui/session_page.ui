@@ -1,0 +1,207 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<interface>
+  <template class="BougeotteSessionPage" parent="GtkScrolledWindow">
+    <property name="hscrollbar-policy">never</property>
+    <property name="vexpand">True</property>
+    <property name="child">
+      <object class="AdwClamp">
+        <property name="maximum-size">520</property>
+        <property name="child">
+          <object class="GtkBox">
+            <property name="orientation">vertical</property>
+            <property name="spacing">18</property>
+            <property name="margin-top">18</property>
+            <property name="margin-bottom">24</property>
+            <property name="margin-start">16</property>
+            <property name="margin-end">16</property>
+    <child>
+      <object class="GtkLabel" id="status_label">
+        <property name="wrap">True</property>
+        <property name="justify">center</property>
+        <style>
+          <class name="title-4"/>
+        </style>
+      </object>
+    </child>
+    <child>
+      <object class="GtkBox" id="card">
+        <property name="orientation">vertical</property>
+        <property name="spacing">10</property>
+        <style>
+          <class name="card"/>
+          <class name="padded-card"/>
+        </style>
+        <child>
+          <object class="GtkLabel" id="title_label">
+            <property name="wrap">True</property>
+            <property name="justify">center</property>
+            <style>
+              <class name="title-2"/>
+            </style>
+          </object>
+        </child>
+        <child>
+          <object class="GtkLabel" id="instruction_label">
+            <property name="wrap">True</property>
+            <property name="justify">center</property>
+            <style>
+              <class name="title-4"/>
+            </style>
+          </object>
+        </child>
+        <child>
+          <object class="GtkLabel" id="note_label">
+            <property name="wrap">True</property>
+            <property name="justify">center</property>
+            <style>
+              <class name="caption"/>
+              <class name="dim-label"/>
+            </style>
+          </object>
+        </child>
+        <child>
+          <object class="GtkLabel" id="timer_label">
+            <property name="label">00:00</property>
+            <style>
+              <class name="timer"/>
+            </style>
+          </object>
+        </child>
+        <child>
+          <object class="GtkProgressBar" id="progress_bar">
+            <property name="margin-start">12</property>
+            <property name="margin-end">12</property>
+          </object>
+        </child>
+        <child>
+          <object class="GtkLabel" id="kcal_label">
+            <style>
+              <class name="dim-label"/>
+            </style>
+          </object>
+        </child>
+        <child>
+          <object class="GtkLabel" id="encouragement_label">
+            <property name="label" translatable="yes">You should be able to talk while pedaling.</property>
+            <property name="wrap">True</property>
+            <property name="justify">center</property>
+          </object>
+        </child>
+        <child>
+          <object class="GtkButton" id="start_button">
+            <property name="label" translatable="yes">▶  Start the session</property>
+            <property name="halign">center</property>
+            <property name="margin-top">6</property>
+            <style>
+              <class name="suggested-action"/>
+              <class name="pill"/>
+            </style>
+          </object>
+        </child>
+        <child>
+          <object class="GtkBox" id="running_row">
+            <property name="spacing">12</property>
+            <property name="halign">center</property>
+            <property name="margin-top">6</property>
+            <child>
+              <object class="GtkButton" id="pause_button">
+                <property name="label" translatable="yes">⏸  Pause</property>
+                <style>
+                  <class name="pill"/>
+                </style>
+              </object>
+            </child>
+            <child>
+              <object class="GtkButton" id="finish_button">
+                <property name="label" translatable="yes">⏹  Finish</property>
+                <style>
+                  <class name="pill"/>
+                </style>
+              </object>
+            </child>
+          </object>
+        </child>
+      </object>
+    </child>
+    <child>
+      <object class="AdwPreferencesGroup">
+        <property name="title" translatable="yes">Session settings</property>
+        <property name="description" translatable="yes">Already filled in for you. Only change them if needed.</property>
+        <child>
+          <object class="AdwSpinRow" id="minutes_row">
+            <property name="title" translatable="yes">Duration (minutes)</property>
+            <property name="adjustment">
+              <object class="GtkAdjustment">
+                <property name="lower">1</property>
+                <property name="upper">90</property>
+                <property name="step-increment">1</property>
+              </object>
+            </property>
+          </object>
+        </child>
+        <child>
+          <object class="AdwSpinRow" id="level_row">
+            <property name="title" translatable="yes">Level on the dial</property>
+            <property name="subtitle" translatable="yes">Can be changed during the session</property>
+            <property name="adjustment">
+              <object class="GtkAdjustment">
+                <property name="lower">0</property>
+                <property name="upper">16</property>
+                <property name="step-increment">1</property>
+              </object>
+            </property>
+          </object>
+        </child>
+      </object>
+    </child>
+    <child>
+      <object class="GtkButton" id="gentle_button">
+        <property name="label" translatable="yes">😴  Gentle session (5 min, level 10)</property>
+        <property name="halign">center</property>
+        <style>
+          <class name="pill"/>
+        </style>
+      </object>
+    </child>
+    <child>
+      <object class="GtkLabel">
+        <property name="label" translatable="yes">For low-energy days. It still counts.</property>
+        <style>
+          <class name="caption"/>
+          <class name="dim-label"/>
+        </style>
+      </object>
+    </child>
+    <child>
+      <object class="GtkButton" id="free_button">
+        <property name="label" translatable="yes">🚲  Free pedaling</property>
+        <property name="halign">center</property>
+        <style>
+          <class name="pill"/>
+        </style>
+      </object>
+    </child>
+    <child>
+      <object class="GtkLabel">
+        <property name="label" translatable="yes">Duration and level above, without advancing the program.</property>
+        <style>
+          <class name="caption"/>
+          <class name="dim-label"/>
+        </style>
+      </object>
+    </child>
+    <child>
+      <object class="GtkButton" id="manual_button">
+        <property name="label" translatable="yes">I pedaled without the timer</property>
+        <property name="halign">center</property>
+        <style>
+          <class name="flat"/>
+        </style>
+      </object>
+    </child>
+          </object>
+        </property>
+      </object>
+    </property>
+  </template>
+</interface>

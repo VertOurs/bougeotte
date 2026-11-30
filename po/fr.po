@@ -1,0 +1,622 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+# Copyright (C) 2026 VertOurs
+# This file is distributed under the same license as the Bougeotte package.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Bougeotte 0.2.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-27 18:40+0100\n"
+"PO-Revision-Date: 2026-11-27\n"
+"Last-Translator: VertOurs <vertours.dev@gmail.com>\n"
+"Language-Team: French\n"
+"Language: fr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+
+msgid "11 to 12"
+msgstr "11 à 12"
+
+msgid "12 to 13"
+msgstr "12 à 13"
+
+msgid "Mon."
+msgstr "lun."
+
+msgid "Tue."
+msgstr "mar."
+
+msgid "Wed."
+msgstr "mer."
+
+msgid "Thu."
+msgstr "jeu."
+
+msgid "Fri."
+msgstr "ven."
+
+msgid "Sat."
+msgstr "sam."
+
+msgid "Sun."
+msgstr "dim."
+
+msgid "Jan."
+msgstr "janv."
+
+msgid "Feb."
+msgstr "févr."
+
+msgid "Mar."
+msgstr "mars"
+
+msgid "Apr."
+msgstr "avr."
+
+msgid "May"
+msgstr "mai"
+
+msgid "Jun."
+msgstr "juin"
+
+msgid "Jul."
+msgstr "juil."
+
+msgid "Aug."
+msgstr "août"
+
+msgid "Sep."
+msgstr "sept."
+
+msgid "Oct."
+msgstr "oct."
+
+msgid "Nov."
+msgstr "nov."
+
+msgid "Dec."
+msgstr "déc."
+
+msgid "Program session"
+msgstr "Séance du programme"
+
+msgid "Gentle session"
+msgstr "Séance douce"
+
+msgid "Short session"
+msgstr "Séance écourtée"
+
+msgid "Free pedaling"
+msgstr "Pédalage libre"
+
+msgid "Session done! Your future self says thanks."
+msgstr "Séance faite ! Ton futur toi te dit merci."
+
+msgid "One more in the bag."
+msgstr "Et une de plus dans la boîte."
+
+msgid "You got on the bike, that was the hard part."
+msgstr "Tu es monté sur le vélo, c'était le plus dur."
+
+msgid "Well done. Go drink a big glass of water."
+msgstr "Bien joué. Va boire un grand verre d'eau."
+
+msgid "Little by little, it adds up."
+msgstr "Petit à petit, ça s'accumule."
+
+msgid "Nice, that's exactly how it works."
+msgstr "Bravo, c'est exactement comme ça que ça marche."
+
+msgid "5 minutes on a tired day is a real win."
+msgstr "5 minutes un jour de fatigue, c'est une vraie victoire."
+
+msgid "You kept the habit going, that's what counts."
+msgstr "Tu as gardé l'habitude, c'est ça qui compte."
+
+msgid "Slowly but surely. Nice."
+msgstr "Doucement mais sûrement. Bravo."
+
+msgid "No big deal, it still counts."
+msgstr "Pas grave du tout, ça compte quand même."
+
+msgid "You did what you could today, and that's just fine."
+msgstr "Tu as fait ce que tu pouvais aujourd'hui, et c'est très bien."
+
+msgid "Noted. Next time, one level down."
+msgstr "Noté. La prochaine fois, on baisse d'un cran."
+
+msgid "Moving around is already good news."
+msgstr "Du mouvement, c'est déjà une bonne nouvelle."
+
+msgid "Free pedaling recorded, nice."
+msgstr "Pédalage libre enregistré, bravo."
+
+msgid "Every minute counts, thank you."
+msgstr "Chaque minute compte, merci à toi."
+
+msgid "Halfway done!"
+msgstr "La moitié est faite !"
+
+msgid "Halfway point. You've got this."
+msgstr "Mi-parcours. Tu gères."
+
+msgid "Already halfway, keep it up."
+msgstr "Déjà la moitié, continue comme ça."
+
+msgid "First pedal stroke"
+msgstr "Premier coup de pédale"
+
+msgid "1 session"
+msgstr "1 séance"
+
+msgid "Becoming a habit"
+msgstr "Ça devient une habitude"
+
+msgid "3 sessions"
+msgstr "3 séances"
+
+msgid "Listening to your body"
+msgstr "À l'écoute de son corps"
+
+msgid "1 gentle session"
+msgstr "1 séance douce"
+
+msgid "Week 1 done"
+msgstr "Semaine 1 bouclée"
+
+msgid "3 program sessions"
+msgstr "3 séances du programme"
+
+msgid "Full week"
+msgstr "Semaine complète"
+
+msgid "3 sessions in the same week"
+msgstr "3 séances dans la même semaine"
+
+msgid "One hour on the clock"
+msgstr "Une heure au compteur"
+
+msgid "60 minutes total"
+msgstr "60 minutes cumulées"
+
+msgid "Week 2 done"
+msgstr "Semaine 2 bouclée"
+
+msgid "6 program sessions"
+msgstr "6 séances du programme"
+
+msgid "Ten sessions"
+msgstr "Dix séances"
+
+msgid "10 sessions"
+msgstr "10 séances"
+
+msgid "1,000 kcal"
+msgstr "1 000 kcal"
+
+msgid "1,000 kcal total"
+msgstr "1 000 kcal cumulées"
+
+msgid "Week 3 done"
+msgstr "Semaine 3 bouclée"
+
+msgid "9 program sessions"
+msgstr "9 séances du programme"
+
+msgid "Program complete"
+msgstr "Programme terminé"
+
+msgid "12 program sessions"
+msgstr "12 séances du programme"
+
+msgid "Five hours on the clock"
+msgstr "Cinq heures au compteur"
+
+msgid "300 minutes total"
+msgstr "300 minutes cumulées"
+
+#, python-brace-format
+msgid "Week {week} · session {number}/{total}"
+msgstr "Semaine {week} · séance {number}/{total}"
+
+msgid "Maintenance"
+msgstr "Entretien"
+
+msgid ""
+"Once a week, you can try intervals: 2 min at level 14 then 3 min at level "
+"11, 4 times."
+msgstr "Une fois par semaine, tu peux tenter les intervalles : 2 min au niveau 14 puis 3 min au niveau 11, 4 fois."
+
+msgid "One level lower than planned, because the last session was cut short."
+msgstr "Un cran plus bas que prévu, car la dernière séance a été écourtée."
+
+msgid "🚴 This is a good time for a first session."
+msgstr "🚴 C'est le bon moment pour une première séance."
+
+msgid "✅ Today's session done. Nice!"
+msgstr "✅ Séance du jour faite. Bravo !"
+
+msgid ""
+"😴 A rest day is recommended. A gentle session is still fine if you feel "
+"like it."
+msgstr "😴 Jour de repos conseillé. La séance douce reste possible si tu en as envie."
+
+msgid "🚴 It's a good day to pedal."
+msgstr "🚴 C'est un bon jour pour pédaler."
+
+msgid ""
+"Unreadable data file, could not keep a copy: nothing was changed on disk."
+msgstr "Fichier de données illisible, impossible d'en garder une copie : rien n'a été modifié sur le disque."
+
+#, python-brace-format
+msgid "Unreadable data file, a copy is kept ({name})"
+msgstr "Fichier de données illisible, une copie est gardée ({name})"
+
+msgid "No data found. Used Bougeotte before? Import your old data."
+msgstr "Aucune donnée trouvée. Tu utilisais déjà Bougeotte ? Importe tes anciennes données."
+
+msgid "Today"
+msgstr "Aujourd'hui"
+
+msgid "Progress"
+msgstr "Progrès"
+
+msgid "Nothing yet"
+msgstr "Rien pour l'instant"
+
+msgid "Playful tracking of a desk elliptical bike."
+msgstr "Suivi ludique du vélo elliptique de bureau."
+
+msgid "Resume the session?"
+msgstr "Reprendre la séance ?"
+
+msgid "A session was running before closing."
+msgstr "Une séance était en cours avant la fermeture."
+
+msgid "Discard"
+msgstr "Abandonner"
+
+msgid "Resume"
+msgstr "Reprendre"
+
+msgid "Unrecorded session?"
+msgstr "Séance non enregistrée ?"
+
+#, python-brace-format
+msgid ""
+"{minutes} min of pedaling seems to have happened on {date} without being "
+"recorded."
+msgstr "{minutes} min de pédalage semblent avoir eu lieu le {date} sans être enregistrées."
+
+msgid "Ignore"
+msgstr "Ignorer"
+
+msgid "Add"
+msgstr "Ajouter"
+
+msgid "Session resumed"
+msgstr "Séance reprise"
+
+msgid "Session resumed after an unplanned shutdown."
+msgstr "Séance reprise après une fermeture imprévue."
+
+#, python-brace-format
+msgid "{minutes} minutes at level {level}"
+msgstr "{minutes} minutes au niveau {level}"
+
+#, python-brace-format
+msgid "≈ {kcal} kcal planned"
+msgstr "≈ {kcal} kcal prévues"
+
+msgid "▶  Resume"
+msgstr "▶  Reprendre"
+
+msgid "⏸  Pause"
+msgstr "⏸  Pause"
+
+msgid ""
+"📏 It's been a week: a weigh-in, if you want to check in (no obligation)."
+msgstr "📏 Ça fait une semaine : une pesée, si tu veux faire un point (aucune obligation)."
+
+msgid "🚴 It's been a few days: a session, if you feel like it?"
+msgstr "🚴 Ça fait quelques jours : une séance, si tu veux ?"
+
+msgid ""
+"Could not save (disk space or permissions?). Nothing is lost for now, but "
+"try again soon."
+msgstr "Impossible d'enregistrer (espace disque ou permissions ?). Rien n'est perdu pour l'instant, mais réessaie vite."
+
+#, python-brace-format
+msgid "Export successful: {path}"
+msgstr "Export réussi : {path}"
+
+msgid "Export failed (see the logs)."
+msgstr "Échec de l'export (voir les journaux)."
+
+msgid "Import data"
+msgstr "Importer des données"
+
+msgid "JSON files"
+msgstr "Fichiers JSON"
+
+msgid "File picker unavailable (see the logs)."
+msgstr "Sélecteur de fichier indisponible (voir les journaux)."
+
+msgid "Invalid or missing file, import cancelled. Nothing changed."
+msgstr "Fichier invalide ou introuvable, import annulé. Rien n'est changé."
+
+msgid "Could not back up your current data, import cancelled for safety."
+msgstr "Impossible de sauvegarder tes données actuelles, import annulé par sécurité."
+
+msgid "Import successful."
+msgstr "Import réussi."
+
+msgid "Here we go! You should be able to talk while pedaling."
+msgstr "C'est parti ! Tu dois pouvoir parler en pédalant."
+
+#, python-brace-format
+msgid "🔥 {kcal} kcal"
+msgstr "🔥 {kcal} kcal"
+
+msgid "Last minute! You can drop a level if you want."
+msgstr "Dernière minute ! Tu peux baisser d'un cran si tu veux."
+
+msgid "Paused. Take your time."
+msgstr "En pause. Prends ton temps."
+
+msgid "Back at it!"
+msgstr "On reprend !"
+
+msgid "Session cancelled (under a minute)."
+msgstr "Séance annulée (moins d'une minute)."
+
+msgid "You should be able to talk while pedaling."
+msgstr "Tu dois pouvoir parler en pédalant."
+
+msgid "Session done!"
+msgstr "Séance terminée !"
+
+msgid "Nice. Pedal gently for another minute, then drink some water."
+msgstr "Bravo. Pédale encore 1 minute tout doucement, puis bois un peu d'eau."
+
+msgid "🎉 4-week program complete! Huge."
+msgstr "🎉 Programme de 4 semaines terminé ! Énorme."
+
+#, python-brace-format
+msgid "🎉 Week {week} done! Next step: {minutes} minutes."
+msgstr "🎉 Semaine {week} terminée ! Prochaine étape : {minutes} minutes."
+
+#, python-brace-format
+msgid "{message} (+{kcal} kcal)"
+msgstr "{message} (+{kcal} kcal)"
+
+msgid "Undo"
+msgstr "Annuler"
+
+#, python-brace-format
+msgid "{emoji}  New badge: {name}"
+msgstr "{emoji}  Nouveau badge : {name}"
+
+msgid "Session removed."
+msgstr "Séance retirée."
+
+msgid "Restore"
+msgstr "Rétablir"
+
+msgid "Edit session"
+msgstr "Modifier la séance"
+
+msgid "Duration (minutes)"
+msgstr "Durée (minutes)"
+
+msgid "Level"
+msgstr "Niveau"
+
+msgid "Save"
+msgstr "Valider"
+
+msgid "Add a past session"
+msgstr "Ajouter une séance passée"
+
+msgid "Cannot add a session in the future."
+msgstr "Impossible d'ajouter une séance dans le futur."
+
+msgid "There must always be at least one weighing left."
+msgstr "Il doit toujours rester au moins une pesée."
+
+msgid "Weighing removed."
+msgstr "Pesée retirée."
+
+msgid "Edit weighing"
+msgstr "Modifier la pesée"
+
+msgid "New weight (kg)"
+msgstr "Nouveau poids (kg)"
+
+#, python-brace-format
+msgid "{date} · {minutes} min · level {levels}"
+msgstr "{date} · {minutes} min · niveau {levels}"
+
+#, python-brace-format
+msgid "{name} · {kcal} kcal"
+msgstr "{name} · {kcal} kcal"
+
+#, python-brace-format
+msgid "{date} · {weight} kg"
+msgstr "{date} · {weight} kg"
+
+msgid "sessions"
+msgstr "séances"
+
+msgid "minutes"
+msgstr "minutes"
+
+msgid "kcal (est.)"
+msgstr "kcal (estim.)"
+
+msgid "this week"
+msgstr "cette semaine"
+
+msgid "Program (4 weeks)"
+msgstr "Programme (4 semaines)"
+
+#, python-brace-format
+msgid "W{week}"
+msgstr "S{week}"
+
+#, python-brace-format
+msgid "Week {week}, session {session}"
+msgstr "Semaine {week}, séance {session}"
+
+#, python-brace-format
+msgid "{reference}: done"
+msgstr "{reference} : faite"
+
+#, python-brace-format
+msgid "{reference}: to do now"
+msgstr "{reference} : à faire maintenant"
+
+#, python-brace-format
+msgid "{reference}: not done yet"
+msgstr "{reference} : pas encore faite"
+
+#, python-brace-format
+msgid "{minutes} min · lvl. {level}"
+msgstr "{minutes} min · niv. {level}"
+
+#, python-brace-format
+msgid "🏆 Program complete! Maintenance sessions since: {count}."
+msgstr "🏆 Programme terminé ! Séances d'entretien depuis : {count}."
+
+#, python-brace-format
+msgid ""
+"{done}/{total} program sessions. Gentle and short sessions count toward your "
+"total, but do not advance this grid."
+msgstr "{done}/{total} séances du programme. Les séances douces et écourtées comptent dans ton total, mais ne font pas avancer cette grille."
+
+msgid "Restart the program (week 1)"
+msgstr "Recommencer le programme (semaine 1)"
+
+msgid "Program restarted at week 1."
+msgstr "Programme recommencé à la semaine 1."
+
+msgid "Weight over time"
+msgstr "Évolution du poids"
+
+msgid "Not enough weighings yet for a chart."
+msgstr "Pas encore assez de pesées pour une courbe."
+
+#, python-brace-format
+msgid "Current trend (7-day average): {weight:.1f} kg"
+msgstr "Tendance actuelle (moyenne sur 7 jours) : {weight:.1f} kg"
+
+#, python-brace-format
+msgid "Badges ({earned}/{total})"
+msgstr "Badges ({earned}/{total})"
+
+msgid "Session in progress"
+msgstr "Séance en cours"
+
+msgid ""
+"GTK4 or libadwaita not found.\n"
+"Fedora: sudo dnf install python3-gobject gtk4 libadwaita\n"
+"Ubuntu/Mint: sudo apt install python3-gi gir1.2-gtk-4.0 gir1.2-adw-1\n"
+"Arch: sudo pacman -S python-gobject gtk4 libadwaita\n"
+"NixOS: see README.md"
+msgstr "GTK4 ou libadwaita introuvable.\nFedora : sudo dnf install python3-gobject gtk4 libadwaita\nUbuntu/Mint : sudo apt install python3-gi gir1.2-gtk-4.0 gir1.2-adw-1\nArch : sudo pacman -S python-gobject gtk4 libadwaita\nNixOS : voir README.md"
+
+#, python-brace-format
+msgid ""
+"libadwaita {version} found, but Bougeotte needs at least 1.4 "
+"(Adw.ToolbarView and Adw.SpinRow date from that version).\n"
+"Update your distribution, or see README.md."
+msgstr "libadwaita {version} trouvée, mais Bougeotte a besoin d'au moins la 1.4 (Adw.ToolbarView et Adw.SpinRow datent de cette version).\nMets à jour ta distribution, ou vois README.md."
+
+msgid "Weighing history"
+msgstr "Historique du poids"
+
+msgid "Session history"
+msgstr "Historique des séances"
+
+msgid "Settings"
+msgstr "Réglages"
+
+msgid "Your weight (kg)"
+msgstr "Ton poids (kg)"
+
+msgid "Only used to estimate calories"
+msgstr "Sert uniquement à estimer les calories"
+
+msgid "Weekly weigh-in reminder"
+msgstr "Rappel hebdomadaire de pesée"
+
+msgid "A message if you haven't logged your weight in a week (no obligation)"
+msgstr "Un message si tu n'as pas noté ton poids depuis une semaine (aucune obligation)"
+
+msgid "Reminder if no session in several days"
+msgstr "Rappel si pas de séance depuis plusieurs jours"
+
+msgid "A message after 4 days without an intense session (no obligation)"
+msgstr "Un message après 4 jours sans séance intense (aucune obligation)"
+
+msgid "Data"
+msgstr "Données"
+
+msgid "Export my data"
+msgstr "Exporter mes données"
+
+msgid "To a JSON file in your home folder"
+msgstr "Vers un fichier JSON dans ton dossier personnel"
+
+msgid "Export"
+msgstr "Exporter"
+
+msgid "Replaces your current data (a backup is made first)"
+msgstr "Remplace tes données actuelles (une sauvegarde est faite avant)"
+
+msgid "Import…"
+msgstr "Importer…"
+
+msgid "▶  Start the session"
+msgstr "▶  Démarrer la séance"
+
+msgid "⏹  Finish"
+msgstr "⏹  Terminer"
+
+msgid "Session settings"
+msgstr "Réglages de la séance"
+
+msgid "Already filled in for you. Only change them if needed."
+msgstr "Déjà remplis pour toi. Change-les seulement si besoin."
+
+msgid "Level on the dial"
+msgstr "Niveau sur la molette"
+
+msgid "Can be changed during the session"
+msgstr "Modifiable pendant la séance"
+
+msgid "😴  Gentle session (5 min, level 10)"
+msgstr "😴  Séance douce (5 min, niveau 10)"
+
+msgid "For low-energy days. It still counts."
+msgstr "Pour les jours sans énergie. Ça compte aussi."
+
+msgid "🚲  Free pedaling"
+msgstr "🚲  Pédalage libre"
+
+msgid "Duration and level above, without advancing the program."
+msgstr "Durée et niveau ci-dessus, sans faire avancer le programme."
+
+msgid "I pedaled without the timer"
+msgstr "J'ai pédalé sans le minuteur"
+
+msgid "Edit"
+msgstr "Modifier"
+
+msgid "Delete"
+msgstr "Supprimer"
+
+msgid "About Bougeotte"
+msgstr "À propos de Bougeotte"

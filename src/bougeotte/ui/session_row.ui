@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<interface>
+  <template class="BougeotteSessionRow" parent="AdwActionRow">
+    <property name="use-markup">False</property>
+    <child type="prefix">
+      <object class="GtkLabel" id="emoji_label"/>
+    </child>
+    <child type="suffix">
+      <object class="GtkButton" id="edit_button">
+        <property name="label" translatable="yes">Edit</property>
+        <property name="valign">center</property>
+        <style>
+          <class name="flat"/>
+        </style>
+      </object>
+    </child>
+    <child type="suffix">
+      <object class="GtkButton" id="delete_button">
+        <property name="label" translatable="yes">Delete</property>
+        <property name="valign">center</property>
+        <style>
+          <class name="flat"/>
+        </style>
+      </object>
+    </child>
+  </template>
+</interface>

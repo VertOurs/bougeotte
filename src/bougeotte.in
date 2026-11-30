@@ -1,0 +1,19 @@
+#!@PYTHON@
+# SPDX-License-Identifier: GPL-3.0-or-later
+# SPDX-FileCopyrightText: 2026 VertOurs
+
+"""Installed entry point for Bougeotte, configured by Meson from
+bougeotte.in. Mirrors the dev-mode launcher (bougeotte.py, repository
+root), which inserts src/ on sys.path instead of a Meson-configured
+PKGDATADIR."""
+
+import sys
+
+PKGDATADIR = "@PKGDATADIR@"
+
+sys.path.insert(0, PKGDATADIR)
+
+from bougeotte.ui import main
+
+if __name__ == "__main__":
+    sys.exit(main())

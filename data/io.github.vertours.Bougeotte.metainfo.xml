@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- SPDX-License-Identifier: GPL-3.0-or-later -->
+<!-- SPDX-FileCopyrightText: 2026 VertOurs -->
+<component type="desktop-application">
+  <id>io.github.vertours.Bougeotte</id>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>GPL-3.0-or-later</project_license>
+
+  <name>Bougeotte</name>
+  <summary>Track your desk elliptical bike sessions</summary>
+
+  <description>
+    <p>
+      Bougeotte follows one person's use of a desk elliptical bike: a
+      4-week program of timed sessions, plus free pedaling on top of it
+      with no objective. Today's session is already set for you; start
+      it, pause it, or pick a gentle 5-minute session instead on a
+      low-energy day.
+    </p>
+    <p>
+      Progress is tracked across the program's weeks, with badges for
+      milestones reached, a full session history, and an optional weight
+      log. Everything stays in a single local file; nothing is sent
+      anywhere.
+    </p>
+  </description>
+
+  <launchable type="desktop-id">io.github.vertours.Bougeotte.desktop</launchable>
+
+  <url type="homepage">https://github.com/VertOurs/bougeotte</url>
+  <url type="bugtracker">https://github.com/VertOurs/bougeotte/issues</url>
+  <url type="vcs-browser">https://github.com/VertOurs/bougeotte</url>
+  <url type="contribute">https://github.com/VertOurs/bougeotte/blob/main/CONTRIBUTING.md</url>
+
+  <developer id="io.github.vertours">
+    <name>VertOurs</name>
+  </developer>
+
+  <content_rating type="oars-1.1"/>
+
+  <branding>
+    <!-- The green gradient of the icon (data/icons/.../Bougeotte.svg). -->
+    <color type="primary" scheme_preference="light">#57e389</color>
+    <color type="primary" scheme_preference="dark">#26a269</color>
+  </branding>
+
+  <screenshots>
+    <screenshot type="default">
+      <image>https://raw.githubusercontent.com/VertOurs/bougeotte/main/data/screenshots/today.png</image>
+      <caption>The Today tab: the session set for you, ready to start</caption>
+    </screenshot>
+    <screenshot>
+      <image>https://raw.githubusercontent.com/VertOurs/bougeotte/main/data/screenshots/progress.png</image>
+      <caption>The Progress tab: the 4-week grid, badges, history and weight</caption>
+    </screenshot>
+  </screenshots>
+
+  <releases>
+    <release version="1.0.0" date="2026-11-30">
+      <description>
+        <p>
+          First public release. Feature set now frozen: Bougeotte moves
+          into maintenance only (the GNOME runtime once a year, and
+          fixes). No change to the data format.
+        </p>
+      </description>
+    </release>
+    <release version="0.5.0" date="2026-11-30">
+      <description>
+        <p>
+          Bougeotte now packages as a Flatpak, built with Meson. A fresh
+          install starting with no data (a Flatpak's sandbox has its own,
+          separate from an earlier non-Flatpak install) now opens on the
+          Progress tab with a prompt to import an existing export, instead
+          of silently starting from zero. No change to the data format.
+        </p>
+      </description>
+    </release>
+    <release version="0.4.0" date="2026-11-30">
+      <description>
+        <p>
+          Real types throughout core/ (TypedDict/dataclass, no more cast),
+          the last French identifiers translated, and a crash during a
+          running session no longer risks losing it: a proper dialog now
+          offers to resume or discard, cleared only once answered. No
+          change to the data format.
+        </p>
+      </description>
+    </release>
+    <release version="0.3.0" date="2026-11-27">
+      <description>
+        <p>
+          The interface is now built from Gtk.Template .ui files, with
+          keyboard shortcuts, an About dialog, and a native file picker for
+          importing data. No change to the data format.
+        </p>
+      </description>
+    </release>
+    <release version="0.2.0" date="2026-11-27">
+      <description>
+        <p>
+          Business logic moved to a core/ module with no GTK dependency,
+          full type checking and test coverage. Data format v3: English
+          JSON keys, stable identifiers for sessions and weighings, and a
+          safer atomic save. Existing data migrates automatically.
+        </p>
+      </description>
+    </release>
+    <release version="0.1.0" date="2026-11-26">
+      <description>
+        <p>Project foundations: tooling, licensing, documentation.</p>
+      </description>
+    </release>
+  </releases>
+</component>

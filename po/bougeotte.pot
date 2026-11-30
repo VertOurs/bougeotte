@@ -1,0 +1,609 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+# Copyright (C) 2026 VertOurs
+# This file is distributed under the same license as the Bougeotte package.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Bougeotte 0.2.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-27 18:40+0100\n"
+"PO-Revision-Date: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "11 to 12"
+msgstr ""
+
+msgid "12 to 13"
+msgstr ""
+
+msgid "Mon."
+msgstr ""
+
+msgid "Tue."
+msgstr ""
+
+msgid "Wed."
+msgstr ""
+
+msgid "Thu."
+msgstr ""
+
+msgid "Fri."
+msgstr ""
+
+msgid "Sat."
+msgstr ""
+
+msgid "Sun."
+msgstr ""
+
+msgid "Jan."
+msgstr ""
+
+msgid "Feb."
+msgstr ""
+
+msgid "Mar."
+msgstr ""
+
+msgid "Apr."
+msgstr ""
+
+msgid "May"
+msgstr ""
+
+msgid "Jun."
+msgstr ""
+
+msgid "Jul."
+msgstr ""
+
+msgid "Aug."
+msgstr ""
+
+msgid "Sep."
+msgstr ""
+
+msgid "Oct."
+msgstr ""
+
+msgid "Nov."
+msgstr ""
+
+msgid "Dec."
+msgstr ""
+
+msgid "Program session"
+msgstr ""
+
+msgid "Gentle session"
+msgstr ""
+
+msgid "Short session"
+msgstr ""
+
+msgid "Free pedaling"
+msgstr ""
+
+msgid "Session done! Your future self says thanks."
+msgstr ""
+
+msgid "One more in the bag."
+msgstr ""
+
+msgid "You got on the bike, that was the hard part."
+msgstr ""
+
+msgid "Well done. Go drink a big glass of water."
+msgstr ""
+
+msgid "Little by little, it adds up."
+msgstr ""
+
+msgid "Nice, that's exactly how it works."
+msgstr ""
+
+msgid "5 minutes on a tired day is a real win."
+msgstr ""
+
+msgid "You kept the habit going, that's what counts."
+msgstr ""
+
+msgid "Slowly but surely. Nice."
+msgstr ""
+
+msgid "No big deal, it still counts."
+msgstr ""
+
+msgid "You did what you could today, and that's just fine."
+msgstr ""
+
+msgid "Noted. Next time, one level down."
+msgstr ""
+
+msgid "Moving around is already good news."
+msgstr ""
+
+msgid "Free pedaling recorded, nice."
+msgstr ""
+
+msgid "Every minute counts, thank you."
+msgstr ""
+
+msgid "Halfway done!"
+msgstr ""
+
+msgid "Halfway point. You've got this."
+msgstr ""
+
+msgid "Already halfway, keep it up."
+msgstr ""
+
+msgid "First pedal stroke"
+msgstr ""
+
+msgid "1 session"
+msgstr ""
+
+msgid "Becoming a habit"
+msgstr ""
+
+msgid "3 sessions"
+msgstr ""
+
+msgid "Listening to your body"
+msgstr ""
+
+msgid "1 gentle session"
+msgstr ""
+
+msgid "Week 1 done"
+msgstr ""
+
+msgid "3 program sessions"
+msgstr ""
+
+msgid "Full week"
+msgstr ""
+
+msgid "3 sessions in the same week"
+msgstr ""
+
+msgid "One hour on the clock"
+msgstr ""
+
+msgid "60 minutes total"
+msgstr ""
+
+msgid "Week 2 done"
+msgstr ""
+
+msgid "6 program sessions"
+msgstr ""
+
+msgid "Ten sessions"
+msgstr ""
+
+msgid "10 sessions"
+msgstr ""
+
+msgid "1,000 kcal"
+msgstr ""
+
+msgid "1,000 kcal total"
+msgstr ""
+
+msgid "Week 3 done"
+msgstr ""
+
+msgid "9 program sessions"
+msgstr ""
+
+msgid "Program complete"
+msgstr ""
+
+msgid "12 program sessions"
+msgstr ""
+
+msgid "Five hours on the clock"
+msgstr ""
+
+msgid "300 minutes total"
+msgstr ""
+
+#, python-brace-format
+msgid "Week {week} · session {number}/{total}"
+msgstr ""
+
+msgid "Maintenance"
+msgstr ""
+
+msgid ""
+"Once a week, you can try intervals: 2 min at level 14 then 3 min at level "
+"11, 4 times."
+msgstr ""
+
+msgid "One level lower than planned, because the last session was cut short."
+msgstr ""
+
+msgid "🚴 This is a good time for a first session."
+msgstr ""
+
+msgid "✅ Today's session done. Nice!"
+msgstr ""
+
+msgid ""
+"😴 A rest day is recommended. A gentle session is still fine if you feel "
+"like it."
+msgstr ""
+
+msgid "🚴 It's a good day to pedal."
+msgstr ""
+
+msgid ""
+"Unreadable data file, could not keep a copy: nothing was changed on disk."
+msgstr ""
+
+#, python-brace-format
+msgid "Unreadable data file, a copy is kept ({name})"
+msgstr ""
+
+msgid "No data found. Used Bougeotte before? Import your old data."
+msgstr ""
+
+msgid "Today"
+msgstr ""
+
+msgid "Progress"
+msgstr ""
+
+msgid "Nothing yet"
+msgstr ""
+
+msgid "Playful tracking of a desk elliptical bike."
+msgstr ""
+
+msgid "A session was running before closing. Resume it?"
+msgstr ""
+
+msgid "Resume"
+msgstr ""
+
+#, python-brace-format
+msgid ""
+"{minutes} min of pedaling seems to have happened on {date} without being "
+"recorded. Add it?"
+msgstr ""
+
+msgid "Add"
+msgstr ""
+
+msgid "Session resumed"
+msgstr ""
+
+msgid "Session resumed after an unplanned shutdown."
+msgstr ""
+
+#, python-brace-format
+msgid "{minutes} minutes at level {level}"
+msgstr ""
+
+#, python-brace-format
+msgid "≈ {kcal} kcal planned"
+msgstr ""
+
+msgid "▶  Resume"
+msgstr ""
+
+msgid "⏸  Pause"
+msgstr ""
+
+msgid ""
+"📏 It's been a week: a weigh-in, if you want to check in (no obligation)."
+msgstr ""
+
+msgid "🚴 It's been a few days: a session, if you feel like it?"
+msgstr ""
+
+msgid ""
+"Could not save (disk space or permissions?). Nothing is lost for now, but "
+"try again soon."
+msgstr ""
+
+#, python-brace-format
+msgid "Export successful: {path}"
+msgstr ""
+
+msgid "Export failed (see the logs)."
+msgstr ""
+
+msgid "Import data"
+msgstr ""
+
+msgid "JSON files"
+msgstr ""
+
+msgid "File picker unavailable (see the logs)."
+msgstr ""
+
+msgid "Invalid or missing file, import cancelled. Nothing changed."
+msgstr ""
+
+msgid "Could not back up your current data, import cancelled for safety."
+msgstr ""
+
+msgid "Import successful."
+msgstr ""
+
+msgid "Here we go! You should be able to talk while pedaling."
+msgstr ""
+
+#, python-brace-format
+msgid "🔥 {kcal} kcal"
+msgstr ""
+
+msgid "Last minute! You can drop a level if you want."
+msgstr ""
+
+msgid "Paused. Take your time."
+msgstr ""
+
+msgid "Back at it!"
+msgstr ""
+
+msgid "Session cancelled (under a minute)."
+msgstr ""
+
+msgid "You should be able to talk while pedaling."
+msgstr ""
+
+msgid "Session done!"
+msgstr ""
+
+msgid "Nice. Pedal gently for another minute, then drink some water."
+msgstr ""
+
+msgid "🎉 4-week program complete! Huge."
+msgstr ""
+
+#, python-brace-format
+msgid "🎉 Week {week} done! Next step: {minutes} minutes."
+msgstr ""
+
+#, python-brace-format
+msgid "{message} (+{kcal} kcal)"
+msgstr ""
+
+msgid "Undo"
+msgstr ""
+
+#, python-brace-format
+msgid "{emoji}  New badge: {name}"
+msgstr ""
+
+msgid "Session removed."
+msgstr ""
+
+msgid "Restore"
+msgstr ""
+
+msgid "Edit session"
+msgstr ""
+
+msgid "Duration (minutes)"
+msgstr ""
+
+msgid "Level"
+msgstr ""
+
+msgid "Save"
+msgstr ""
+
+msgid "Add a past session"
+msgstr ""
+
+msgid "Cannot add a session in the future."
+msgstr ""
+
+msgid "There must always be at least one weighing left."
+msgstr ""
+
+msgid "Weighing removed."
+msgstr ""
+
+msgid "Edit weighing"
+msgstr ""
+
+msgid "New weight (kg)"
+msgstr ""
+
+#, python-brace-format
+msgid "{date} · {minutes} min · level {levels}"
+msgstr ""
+
+#, python-brace-format
+msgid "{name} · {kcal} kcal"
+msgstr ""
+
+#, python-brace-format
+msgid "{date} · {weight} kg"
+msgstr ""
+
+msgid "sessions"
+msgstr ""
+
+msgid "minutes"
+msgstr ""
+
+msgid "kcal (est.)"
+msgstr ""
+
+msgid "this week"
+msgstr ""
+
+msgid "Program (4 weeks)"
+msgstr ""
+
+#, python-brace-format
+msgid "W{week}"
+msgstr ""
+
+#, python-brace-format
+msgid "Week {week}, session {session}"
+msgstr ""
+
+#, python-brace-format
+msgid "{reference}: done"
+msgstr ""
+
+#, python-brace-format
+msgid "{reference}: to do now"
+msgstr ""
+
+#, python-brace-format
+msgid "{reference}: not done yet"
+msgstr ""
+
+#, python-brace-format
+msgid "{minutes} min · lvl. {level}"
+msgstr ""
+
+#, python-brace-format
+msgid "🏆 Program complete! Maintenance sessions since: {count}."
+msgstr ""
+
+#, python-brace-format
+msgid ""
+"{done}/{total} program sessions. Gentle and short sessions count toward your "
+"total, but do not advance this grid."
+msgstr ""
+
+msgid "Restart the program (week 1)"
+msgstr ""
+
+msgid "Program restarted at week 1."
+msgstr ""
+
+msgid "Weight over time"
+msgstr ""
+
+msgid "Not enough weighings yet for a chart."
+msgstr ""
+
+#, python-brace-format
+msgid "Current trend (7-day average): {weight:.1f} kg"
+msgstr ""
+
+#, python-brace-format
+msgid "Badges ({earned}/{total})"
+msgstr ""
+
+msgid "Session in progress"
+msgstr ""
+
+msgid ""
+"GTK4 or libadwaita not found.\n"
+"Fedora: sudo dnf install python3-gobject gtk4 libadwaita\n"
+"Ubuntu/Mint: sudo apt install python3-gi gir1.2-gtk-4.0 gir1.2-adw-1\n"
+"Arch: sudo pacman -S python-gobject gtk4 libadwaita\n"
+"NixOS: see README.md"
+msgstr ""
+
+#, python-brace-format
+msgid ""
+"libadwaita {version} found, but Bougeotte needs at least 1.4 "
+"(Adw.ToolbarView and Adw.SpinRow date from that version).\n"
+"Update your distribution, or see README.md."
+msgstr ""
+
+msgid "Weighing history"
+msgstr ""
+
+msgid "Session history"
+msgstr ""
+
+msgid "Settings"
+msgstr ""
+
+msgid "Your weight (kg)"
+msgstr ""
+
+msgid "Only used to estimate calories"
+msgstr ""
+
+msgid "Weekly weigh-in reminder"
+msgstr ""
+
+msgid "A message if you haven't logged your weight in a week (no obligation)"
+msgstr ""
+
+msgid "Reminder if no session in several days"
+msgstr ""
+
+msgid "A message after 4 days without an intense session (no obligation)"
+msgstr ""
+
+msgid "Data"
+msgstr ""
+
+msgid "Export my data"
+msgstr ""
+
+msgid "To a JSON file in your home folder"
+msgstr ""
+
+msgid "Export"
+msgstr ""
+
+msgid "Replaces your current data (a backup is made first)"
+msgstr ""
+
+msgid "Import…"
+msgstr ""
+
+msgid "▶  Start the session"
+msgstr ""
+
+msgid "⏹  Finish"
+msgstr ""
+
+msgid "Session settings"
+msgstr ""
+
+msgid "Already filled in for you. Only change them if needed."
+msgstr ""
+
+msgid "Level on the dial"
+msgstr ""
+
+msgid "Can be changed during the session"
+msgstr ""
+
+msgid "😴  Gentle session (5 min, level 10)"
+msgstr ""
+
+msgid "For low-energy days. It still counts."
+msgstr ""
+
+msgid "🚲  Free pedaling"
+msgstr ""
+
+msgid "Duration and level above, without advancing the program."
+msgstr ""
+
+msgid "I pedaled without the timer"
+msgstr ""
+
+msgid "Edit"
+msgstr ""
+
+msgid "Delete"
+msgstr ""
+
+msgid "About Bougeotte"
+msgstr ""

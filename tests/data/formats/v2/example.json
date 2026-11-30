@@ -1,0 +1,24 @@
+{
+  "version": 2,
+  "pesees": [
+    {"date": "2026-02-01T08:00:00", "poids": 78},
+    {"date": "2026-02-15T08:00:00", "poids": 77}
+  ],
+  "seances": [
+    {
+      "date": "2026-02-01T08:00:00",
+      "phases": [{"minutes": 15, "niveau": 12}],
+      "type": "complete"
+    },
+    {
+      "date": "2026-02-03T08:00:00",
+      "phases": [{"minutes": 10, "niveau": 11}, {"minutes": 5, "niveau": 9}],
+      "type": "courte"
+    }
+  ],
+  "rappel_pesee": true,
+  "dernier_rappel_pesee": "2026-02-10T09:00:00",
+  "rappel_seance": false,
+  "dernier_rappel_seance": null,
+  "debut_programme": null
+}
