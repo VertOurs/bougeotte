@@ -21,9 +21,12 @@ autonome n° 5 (30/11/2026) : PR #7 (`build/chantier-5-flatpak` vers
 `main`) et PR #8 (`docs/chantier-6a-docs`, empilée) fusionnées en squash
 par la mission autonome n° 6, tag `v0.5.0`.
 
-**Chantier 7 (publication) en cours**, mission autonome n° 6
-(30/11/2026). Voir la section correspondante ci-dessous et
-`ROADMAP.md`.
+**Chantier 7 (publication) terminé**, mission autonome n° 6
+(30/11/2026) : ce dépôt (`VertOurs/bougeotte`) est la publication,
+historique neuf, version `1.0.0`
+([release](https://github.com/VertOurs/bougeotte/releases/tag/v1.0.0),
+`bougeotte.flatpak` attaché). Voir la section correspondante
+ci-dessous et `ROADMAP.md`.
 
 ## Prérequis du chantier 5 (Flatpak)
 
@@ -331,6 +334,21 @@ repointé vers lui avant toute autre opération.
 Phase 4 : dépôt passé en public (`gh repo edit --visibility public`),
 réglages alignés sur Rature (fusion squash uniquement, suppression
 automatique des branches fusionnées, wiki activé, pas de secret
-requis). Cette branche (`chore/finish-publication`) retire
-l'exception de lint devenue sans objet et coche la liste « Avant toute
-publication » de `ROADMAP.md`. Reste : tag et release `v1.0.0`.
+requis). La branche `chore/finish-publication` retire l'exception de
+lint devenue sans objet et coche la liste « Avant toute publication »
+de `ROADMAP.md`. Tag annoté `v1.0.0` sur `main`, workflow `release.yml`
+déclenché par ce tag réussi du premier coup : la
+[release](https://github.com/VertOurs/bougeotte/releases/tag/v1.0.0)
+porte `bougeotte.flatpak`. Vérifié sans session authentifiée
+(`curl -I`) : la page du dépôt, les deux captures d'écran du
+`metainfo.xml` et la page de la release répondent toutes `200`.
+
+### Phase 5 : rangement
+
+`VertOurs/bougeotte-dev` archivé (`gh repo archive`), jamais supprimé,
+toujours privé. Dossier `bougeotte-public`, clone neuf de
+`VertOurs/bougeotte` à côté du dossier de travail habituel, identité
+noreply réglée, `.claude/settings.local.json` copié : `ruff`, `mypy`
+(avec et sans PyGObject), `pytest --cov` (100 %), `meson setup/compile/
+test` et la construction du Flatpak (sans l'installer) y passent tous,
+preuve que le dépôt public se construit seul depuis un clone propre.

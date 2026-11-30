@@ -179,8 +179,8 @@ réel, comme avant ce document).
 
 ## Chantier 7 : publication
 
-Dépôt public, historique neuf (mission autonome n° 6, 30/11/2026).
-Reste la dernière étape : le tag et la release `v1.0.0`. Voir
+Terminé (mission autonome n° 6, 30/11/2026) : dépôt public, historique
+neuf, tag et release `v1.0.0` (`bougeotte.flatpak` attaché). Voir
 `docs/internal/STATE.md` pour le détail.
 
 - `origin/public-propre` : instantané obsolète d'avant la refonte,
