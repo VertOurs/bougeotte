@@ -274,3 +274,18 @@ fusion, versionnage, commandes de vérification) vivent dans
 ## 11. État courant
 
 Voir `docs/internal/STATE.md`, mis à jour en fin de chaque session.
+
+## État central (Tour de contrôle)
+
+L'état de ce dépôt est suivi dans le dépôt GitHub privé VertOurs/etats-projets,
+fichier `claude/etat-bougeotte.md`. Règles : le `CLAUDE.md` de ce dépôt-là.
+
+À la fin de chaque grosse séance, et quand je dis « synchro » :
+1. Si VertOurs/etats-projets est accessible, ou peut être ajouté à la session
+   avec accès en écriture : mets l'état à jour selon ses règles, puis committe
+   sur son `main` avec le message `etat(bougeotte): synchro du AAAA-MM-JJ`.
+   Ce commit ne touche que etats-projets, jamais ce dépôt-ci.
+2. Sinon : donne-moi le fichier complet dans un bloc de code.
+
+Pour le détail, renvoie au `docs/internal/STATE.md` de ce dépôt s'il existe,
+sans le recopier.
